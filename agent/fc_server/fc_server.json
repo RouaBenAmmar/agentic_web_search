@@ -1,0 +1,21 @@
+{
+    "mcp": {
+        "inputs": [
+        {
+            "type": "promptString",
+            "id": "apiKey",
+            "description": "Firecrawl API Key",
+            "password": true
+        }
+        ],
+        "servers": {
+        "firecrawl": {
+            "command": "npx",
+            "args": ["-y", "firecrawl-mcp"],
+            "env": {
+            "FIRECRAWL_API_KEY": "${input:fc-50496e952f9a4904953dad12f1fb36a0}"
+            }
+        }
+        }
+    }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "2308.11421v1",
+    "title": "TurboViT: Generating Fast Vision Transformers via Generative Architecture Search",
+    "authors": [
+      "Alexander Wong",
+      "Saad Abbasi",
+      "Saeejith Nair"
+    ],
+    "abstract": "Vision transformers have shown unprecedented levels of performance in\ntackling various visual perception tasks in recent years. However, the\narchitectural and computational complexity of such network architectures have\nmade them challenging to deploy in real-world applications with\nhigh-throughput, low-memory requirements. As such, there has been significant\nresearch recently on the design of efficient vision transformer architectures.\nIn this study, we explore the generation of fast vision transformer\narchitecture designs via generative architecture search (GAS) to achieve a\nstrong balance between accuracy and architectural and computational efficiency.\nThrough this generative architecture search process, we create TurboViT, a\nhighly efficient hierarchical vision transformer architecture design that is\ngenerated around mask unit attention and Q-pooling design patterns. The\nresulting TurboViT architecture design achieves significantly lower\narchitectural computational complexity (>2.47$\\times$ smaller than FasterViT-0\nwhile achieving same accuracy) and computational complexity (>3.4$\\times$ fewer\nFLOPs and 0.9% higher accuracy than MobileViT2-2.0) when compared to 10 other\nstate-of-the-art efficient vision transformer network architecture designs\nwithin a similar range of accuracy on the ImageNet-1K dataset. Furthermore,\nTurboViT demonstrated strong inference latency and throughput in both\nlow-latency and batch processing scenarios (>3.21$\\times$ lower latency and\n>3.18$\\times$ higher throughput compared to FasterViT-0 for low-latency\nscenario). These promising results demonstrate the efficacy of leveraging\ngenerative architecture search for generating efficient transformer\narchitecture designs for high-throughput scenarios.",
+    "published": "2023-08-22T13:08:29+00:00",
+    "updated": "2023-08-22T13:08:29+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2308.11421v1",
+    "pdf_metadata": {
+      "char_count": 0,
+      "sample_text": ""
+    }
+  },
+  {
+    "id": "2006.08231v1",
+    "title": "Differentiable Neural Architecture Transformation for Reproducible Architecture Improvement",
+    "authors": [
+      "Do-Guk Kim",
+      "Heung-Chang Lee"
+    ],
+    "abstract": "Recently, Neural Architecture Search (NAS) methods are introduced and show\nimpressive performance on many benchmarks. Among those NAS studies, Neural\nArchitecture Transformer (NAT) aims to improve the given neural architecture to\nhave better performance while maintaining computational costs. However, NAT has\nlimitations about a lack of reproducibility. In this paper, we propose\ndifferentiable neural architecture transformation that is reproducible and\nefficient. The proposed method shows stable performance on various\narchitectures. Extensive reproducibility experiments on two datasets, i.e.,\nCIFAR-10 and Tiny Imagenet, present that the proposed method definitely\noutperforms NAT and be applicable to other models and datasets.",
+    "published": "2020-06-15T09:03:48+00:00",
+    "updated": "2020-06-15T09:03:48+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2006.08231v1",
+    "pdf_metadata": {
+      "char_count": 0,
+      "sample_text": ""
+    }
+  },
+  {
+    "id": "2311.12678v1",
+    "title": "Interpretation of the Transformer and Improvement of the Extractor",
+    "authors": [
+      "Zhe Chen"
+    ],
+    "abstract": "It has been over six years since the Transformer architecture was put\nforward. Surprisingly, the vanilla Transformer architecture is still widely\nused today. One reason is that the lack of deep understanding and comprehensive\ninterpretation of the Transformer architecture makes it more challenging to\nimprove the Transformer architecture. In this paper, we first interpret the\nTransformer architecture comprehensively in plain words based on our\nunderstanding and experiences. The interpretations are further proved and\nverified. These interpretations also cover the Extractor, a family of drop-in\nreplacements for the multi-head self-attention in the Transformer architecture.\nThen, we propose an improvement on a type of the Extractor that outperforms the\nself-attention, without introducing additional trainable parameters.\nExperimental results demonstrate that the improved Extractor performs even\nbetter, showing a way to improve the Transformer architecture.",
+    "published": "2023-11-21T15:36:20+00:00",
+    "updated": "2023-11-21T15:36:20+00:00",
+    "categories": [
+      "cs.LG"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2311.12678v1",
+    "pdf_metadata": {
+      "char_count": 0,
+      "sample_text": ""
+    }
+  },
+  {
+    "id": "2212.02789v1",
+    "title": "A K-variate Time Series Is Worth K Words: Evolution of the Vanilla Transformer Architecture for Long-term Multivariate Time Series Forecasting",
+    "authors": [
+      "Zanwei Zhou",
+      "Ruizhe Zhong",
+      "Chen Yang",
+      "Yan Wang",
+      "Xiaokang Yang",
+      "Wei Shen"
+    ],
+    "abstract": "Multivariate time series forecasting (MTSF) is a fundamental problem in\nnumerous real-world applications. Recently, Transformer has become the de facto\nsolution for MTSF, especially for the long-term cases. However, except for the\none forward operation, the basic configurations in existing MTSF Transformer\narchitectures were barely carefully verified. In this study, we point out that\nthe current tokenization strategy in MTSF Transformer architectures ignores the\ntoken uniformity inductive bias of Transformers. Therefore, the vanilla MTSF\ntransformer struggles to capture details in time series and presents inferior\nperformance. Based on this observation, we make a series of evolution on the\nbasic architecture of the vanilla MTSF transformer. We vary the flawed\ntokenization strategy, along with the decoder structure and embeddings.\nSurprisingly, the evolved simple transformer architecture is highly effective,\nwhich successfully avoids the over-smoothing phenomena in the vanilla MTSF\ntransformer, achieves a more detailed and accurate prediction, and even\nsubstantially outperforms the state-of-the-art Transformers that are\nwell-designed for MTSF.",
+    "published": "2022-12-06T07:00:31+00:00",
+    "updated": "2022-12-06T07:00:31+00:00",
+    "categories": [
+      "cs.LG"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2212.02789v1",
+    "pdf_metadata": {
+      "char_count": 0,
+      "sample_text": ""
+    }
+  },
+  {
+    "id": "2506.19125v1",
+    "title": "Finding Clustering Algorithms in the Transformer Architecture",
+    "authors": [
+      "Kenneth L. Clarkson",
+      "Lior Horesh",
+      "Takuya Ito",
+      "Charlotte Park",
+      "Parikshit Ram"
+    ],
+    "abstract": "The invention of the transformer architecture has revolutionized Artificial\nIntelligence (AI), yielding unprecedented success in areas such as natural\nlanguage processing, computer vision, and multimodal reasoning. Despite these\nadvances, it is unclear whether transformers are able to learn and implement\nprecise algorithms. Here, we demonstrate that transformers can exactly\nimplement a fundamental and widely used algorithm for $k$-means clustering:\nLloyd's algorithm. First, we theoretically prove the existence of such a\ntransformer architecture, which we term the $k$-means transformer, that exactly\nimplements Lloyd's algorithm for $k$-means clustering using the standard\ningredients of modern transformers: attention and residual connections. Next,\nwe numerically implement this transformer and demonstrate in experiments the\nexact correspondence between our architecture and Lloyd's algorithm, providing\na fully neural implementation of $k$-means clustering. Finally, we demonstrate\nthat interpretable alterations (e.g., incorporating layer normalizations or\nmultilayer perceptrons) to this architecture yields diverse and novel variants\nof clustering algorithms, such as soft $k$-means, spherical $k$-means, trimmed\n$k$-means, and more. Collectively, our findings demonstrate how transformer\nmechanisms can precisely map onto algorithmic procedures, offering a clear and\ninterpretable perspective on implementing precise algorithms in transformers.",
+    "published": "2025-06-23T20:52:01+00:00",
+    "updated": "2025-06-23T20:52:01+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2506.19125v1",
+    "pdf_metadata": {
+      "char_count": 0,
+      "sample_text": ""
+    }
+  }
+]

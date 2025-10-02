@@ -1,0 +1,120 @@
+[
+  {
+    "id": "2307.00589v2",
+    "title": "MedCPT: Contrastive Pre-trained Transformers with Large-scale PubMed Search Logs for Zero-shot Biomedical Information Retrieval",
+    "authors": [
+      "Qiao Jin",
+      "Won Kim",
+      "Qingyu Chen",
+      "Donald C. Comeau",
+      "Lana Yeganova",
+      "W. John Wilbur",
+      "Zhiyong Lu"
+    ],
+    "abstract": "Information retrieval (IR) is essential in biomedical knowledge acquisition\nand clinical decision support. While recent progress has shown that language\nmodel encoders perform better semantic retrieval, training such models requires\nabundant query-article annotations that are difficult to obtain in biomedicine.\nAs a result, most biomedical IR systems only conduct lexical matching. In\nresponse, we introduce MedCPT, a first-of-its-kind Contrastively Pre-trained\nTransformer model for zero-shot semantic IR in biomedicine. To train MedCPT, we\ncollected an unprecedented scale of 255 million user click logs from PubMed.\nWith such data, we use contrastive learning to train a pair of\nclosely-integrated retriever and re-ranker. Experimental results show that\nMedCPT sets new state-of-the-art performance on six biomedical IR tasks,\noutperforming various baselines including much larger models such as\nGPT-3-sized cpt-text-XL. In addition, MedCPT also generates better biomedical\narticle and sentence representations for semantic evaluations. As such, MedCPT\ncan be readily applied to various real-world biomedical IR tasks.",
+    "published": "2023-07-02T15:11:59+00:00",
+    "updated": "2023-10-04T01:43:15+00:00",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.CL",
+      "q-bio.QM"
+    ],
+    "doi": "10.1093/bioinformatics/btad651",
+    "pdf_url": "http://arxiv.org/pdf/2307.00589v2"
+  },
+  {
+    "id": "2303.04712v1",
+    "title": "LaSER: Language-Specific Event Recommendation",
+    "authors": [
+      "Sara Abdollahi",
+      "Simon Gottschalk",
+      "Elena Demidova"
+    ],
+    "abstract": "While societal events often impact people worldwide, a significant fraction\nof events has a local focus that primarily affects specific language\ncommunities. Examples include national elections, the development of the\nCoronavirus pandemic in different countries, and local film festivals such as\nthe C\\'esar Awards in France and the Moscow International Film Festival in\nRussia. However, existing entity recommendation approaches do not sufficiently\naddress the language context of recommendation. This article introduces the\nnovel task of language-specific event recommendation, which aims to recommend\nevents relevant to the user query in the language-specific context. This task\ncan support essential information retrieval activities, including web\nnavigation and exploratory search, considering the language context of user\ninformation needs. We propose LaSER, a novel approach toward language-specific\nevent recommendation. LaSER blends the language-specific latent representations\n(embeddings) of entities and events and spatio-temporal event features in a\nlearning to rank model. This model is trained on publicly available Wikipedia\nClickstream data. The results of our user study demonstrate that LaSER\noutperforms state-of-the-art recommendation baselines by up to 33 percentage\npoints in MAP@5 concerning the language-specific relevance of recommended\nevents.",
+    "published": "2023-02-24T22:25:27+00:00",
+    "updated": "2023-02-24T22:25:27+00:00",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "doi": "10.1016/j.websem.2022.100759",
+    "pdf_url": "http://arxiv.org/pdf/2303.04712v1"
+  },
+  {
+    "id": "2311.01472v1",
+    "title": "Relation Extraction from News Articles (RENA): A Tool for Epidemic Surveillance",
+    "authors": [
+      "Jaeff Hong",
+      "Duong Dung",
+      "Danielle Hutchinson",
+      "Zubair Akhtar",
+      "Rosalie Chen",
+      "Rebecca Dawson",
+      "Aditya Joshi",
+      "Samsung Lim",
+      "C Raina MacIntyre",
+      "Deepti Gurdasani"
+    ],
+    "abstract": "Relation Extraction from News Articles (RENA) is a browser-based tool\ndesigned to extract key entities and their semantic relationships in English\nlanguage news articles related to infectious diseases. Constructed using the\nReact framework, this system presents users with an elegant and user-friendly\ninterface. It enables users to input a news article and select from a choice of\ntwo models to generate a comprehensive list of relations within the provided\ntext. As a result, RENA allows real-time parsing of news articles to extract\nkey information for epidemic surveillance, contributing to EPIWATCH, an\nopen-source intelligence-based epidemic warning system.",
+    "published": "2023-10-31T23:14:54+00:00",
+    "updated": "2023-10-31T23:14:54+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2311.01472v1"
+  },
+  {
+    "id": "2302.10346v1",
+    "title": "Exploring the Limits of Transfer Learning with Unified Model in the Cybersecurity Domain",
+    "authors": [
+      "Kuntal Kumar Pal",
+      "Kazuaki Kashihara",
+      "Ujjwala Anantheswaran",
+      "Kirby C. Kuznia",
+      "Siddhesh Jagtap",
+      "Chitta Baral"
+    ],
+    "abstract": "With the increase in cybersecurity vulnerabilities of software systems, the\nways to exploit them are also increasing. Besides these, malware threats,\nirregular network interactions, and discussions about exploits in public forums\nare also on the rise. To identify these threats faster, to detect potentially\nrelevant entities from any texts, and to be aware of software vulnerabilities,\nautomated approaches are necessary. Application of natural language processing\n(NLP) techniques in the Cybersecurity domain can help in achieving this.\nHowever, there are challenges such as the diverse nature of texts involved in\nthe cybersecurity domain, the unavailability of large-scale publicly available\ndatasets, and the significant cost of hiring subject matter experts for\nannotations. One of the solutions is building multi-task models that can be\ntrained jointly with limited data. In this work, we introduce a generative\nmulti-task model, Unified Text-to-Text Cybersecurity (UTS), trained on malware\nreports, phishing site URLs, programming code constructs, social media data,\nblogs, news articles, and public forum posts. We show UTS improves the\nperformance of some cybersecurity datasets. We also show that with a few\nexamples, UTS can be adapted to novel unseen tasks and the nature of data",
+    "published": "2023-02-20T22:21:26+00:00",
+    "updated": "2023-02-20T22:21:26+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2302.10346v1"
+  },
+  {
+    "id": "2410.06370v2",
+    "title": "HumVI: A Multilingual Dataset for Detecting Violent Incidents Impacting Humanitarian Aid",
+    "authors": [
+      "Hemank Lamba",
+      "Anton Abilov",
+      "Ke Zhang",
+      "Elizabeth M. Olson",
+      "Henry k. Dambanemuya",
+      "Jo\u00e3o c. B\u00e1rcia",
+      "David S. Batista",
+      "Christina Wille",
+      "Aoife Cahill",
+      "Joel Tetreault",
+      "Alex Jaimes"
+    ],
+    "abstract": "Humanitarian organizations can enhance their effectiveness by analyzing data\nto discover trends, gather aggregated insights, manage their security risks,\nsupport decision-making, and inform advocacy and funding proposals. However,\ndata about violent incidents with direct impact and relevance for humanitarian\naid operations is not readily available. An automatic data collection and\nNLP-backed classification framework aligned with humanitarian perspectives can\nhelp bridge this gap. In this paper, we present HumVI - a dataset comprising\nnews articles in three languages (English, French, Arabic) containing instances\nof different types of violent incidents categorized by the humanitarian sector\nthey impact, e.g., aid security, education, food security, health, and\nprotection. Reliable labels were obtained for the dataset by partnering with a\ndata-backed humanitarian organization, Insecurity Insight. We provide multiple\nbenchmarks for the dataset, employing various deep learning architectures and\ntechniques, including data augmentation and mask loss, to address different\ntask-related challenges, e.g., domain expansion. The dataset is publicly\navailable at https://github.com/dataminr-ai/humvi-dataset.",
+    "published": "2024-10-08T21:08:13+00:00",
+    "updated": "2024-10-15T20:23:13+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.SI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2410.06370v2"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2412.05449v1",
+    "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+    "authors": [
+      "Raphael Shu",
+      "Nilaksh Das",
+      "Michelle Yuan",
+      "Monica Sunkara",
+      "Yi Zhang"
+    ],
+    "abstract": "AI agents powered by large language models (LLMs) have shown strong\ncapabilities in problem solving. Through combining many intelligent agents,\nmulti-agent collaboration has emerged as a promising approach to tackle\ncomplex, multi-faceted problems that exceed the capabilities of single AI\nagents. However, designing the collaboration protocols and evaluating the\neffectiveness of these systems remains a significant challenge, especially for\nenterprise applications. This report addresses these challenges by presenting a\ncomprehensive evaluation of coordination and routing capabilities in a novel\nmulti-agent collaboration framework. We evaluate two key operational modes: (1)\na coordination mode enabling complex task completion through parallel\ncommunication and payload referencing, and (2) a routing mode for efficient\nmessage forwarding between agents. We benchmark on a set of handcrafted\nscenarios from three enterprise domains, which are publicly released with the\nreport. For coordination capabilities, we demonstrate the effectiveness of\ninter-agent communication and payload referencing mechanisms, achieving\nend-to-end goal success rates of 90%. Our analysis yields several key findings:\nmulti-agent collaboration enhances goal success rates by up to 70% compared to\nsingle-agent approaches in our benchmarks; payload referencing improves\nperformance on code-intensive tasks by 23%; latency can be substantially\nreduced with a routing mechanism that selectively bypasses agent orchestration.\nThese findings offer valuable guidance for enterprise deployments of\nmulti-agent systems and advance the development of scalable, efficient\nmulti-agent collaboration frameworks.",
+    "published": "2024-12-06T22:14:17+00:00",
+    "updated": "2024-12-06T22:14:17+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2412.05449v1"
+  },
+  {
+    "id": "2412.06828v1",
+    "title": "Enhancing LLMs for Impression Generation in Radiology Reports through a Multi-Agent System",
+    "authors": [
+      "Fang Zeng",
+      "Zhiliang Lyu",
+      "Quanzheng Li",
+      "Xiang Li"
+    ],
+    "abstract": "This study introduces \"RadCouncil,\" a multi-agent Large Language Model (LLM)\nframework designed to enhance the generation of impressions in radiology\nreports from the finding section. RadCouncil comprises three specialized\nagents: 1) a \"Retrieval\" Agent that identifies and retrieves similar reports\nfrom a vector database, 2) a \"Radiologist\" Agent that generates impressions\nbased on the finding section of the given report plus the exemplar reports\nretrieved by the Retrieval Agent, and 3) a \"Reviewer\" Agent that evaluates the\ngenerated impressions and provides feedback. The performance of RadCouncil was\nevaluated using both quantitative metrics (BLEU, ROUGE, BERTScore) and\nqualitative criteria assessed by GPT-4, using chest X-ray as a case study.\nExperiment results show improvements in RadCouncil over the single-agent\napproach across multiple dimensions, including diagnostic accuracy, stylistic\nconcordance, and clarity. This study highlights the potential of utilizing\nmultiple interacting LLM agents, each with a dedicated task, to enhance\nperformance in specialized medical tasks and the development of more robust and\nadaptable healthcare AI solutions.",
+    "published": "2024-12-06T21:33:03+00:00",
+    "updated": "2024-12-06T21:33:03+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2412.06828v1"
+  },
+  {
+    "id": "2312.04854v2",
+    "title": "Learning to Break: Knowledge-Enhanced Reasoning in Multi-Agent Debate System",
+    "authors": [
+      "Haotian Wang",
+      "Xiyuan Du",
+      "Weijiang Yu",
+      "Qianglong Chen",
+      "Kun Zhu",
+      "Zheng Chu",
+      "Lian Yan",
+      "Yi Guan"
+    ],
+    "abstract": "Multi-agent debate system (MAD) imitating the process of human discussion in\npursuit of truth, aims to align the correct cognition of different agents for\nthe optimal solution. It is challenging to make various agents perform right\nand highly consistent cognition due to their limited and different knowledge\nbackgrounds (i.e., cognitive islands), which hinders the search for the optimal\nsolution. To address the challenge, we propose a novel\n\\underline{M}ulti-\\underline{A}gent \\underline{D}ebate with\n\\underline{K}nowledge-\\underline{E}nhanced framework (\\textbf{MADKE}) to\npromote the system to find the solution. First, we involve a shared retrieval\nknowledge pool in the debate process to solve the problem of limited and\ndifferent knowledge backgrounds. Then, we propose an adaptive knowledge\nselection method to guarantee the accuracy and personalization of knowledge.\nThis method allows agents to choose whether to use external knowledge in each\nconversation round according to their own needs. Our experimental results on\nsix datasets show that our method achieves state-of-the-art results compared to\nexisting single-agent and multi-agent methods. Further analysis reveals that\nthe introduction of retrieval knowledge can help the agent to break cognitive\nislands in the debate process and effectively improve the consistency and\ncorrectness of the model. Moreover, MADKE using Qwen1.5-72B-Chat surpasses\nGPT-4 by +1.26\\% on average in six datasets, which validates that our method\ncan help open-source LLMs achieve or even surpass the performance of GPT-4. Our\ncode is available at \\url{https://github.com/FutureForMe/MADKE}.",
+    "published": "2023-12-08T06:22:12+00:00",
+    "updated": "2024-07-11T07:28:56+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2312.04854v2"
+  },
+  {
+    "id": "2405.03862v3",
+    "title": "Persona Inconstancy in Multi-Agent LLM Collaboration: Conformity, Confabulation, and Impersonation",
+    "authors": [
+      "Razan Baltaji",
+      "Babak Hemmatian",
+      "Lav R. Varshney"
+    ],
+    "abstract": "Multi-agent AI systems can be used for simulating collective decision-making\nin scientific and practical applications. They can also be used to introduce a\ndiverse group discussion step in chatbot pipelines, enhancing the cultural\nsensitivity of the chatbot's responses. These applications, however, are\npredicated on the ability of AI agents to reliably adopt assigned personas and\nmimic human interactions. To see whether LLM agents satisfy these requirements,\nwe examine AI agent ensembles engaged in cross-national collaboration and\ndebate by analyzing their private responses and chat transcripts. Our findings\nsuggest that multi-agent discussions can support collective AI decisions that\nmore often reflect diverse perspectives, yet this effect is tempered by the\nagents' susceptibility to conformity due to perceived peer pressure and\noccasional challenges in maintaining consistent personas and opinions.\nInstructions that encourage debate in support of one's opinions rather than\ncollaboration increase the rate of inconstancy. Without addressing the factors\nwe identify, the full potential of multi-agent frameworks for producing more\nculturally diverse AI outputs or more realistic simulations of group\ndecision-making may remain untapped.",
+    "published": "2024-05-06T21:20:35+00:00",
+    "updated": "2024-08-14T18:01:13+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "I.2.7"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2405.03862v3"
+  },
+  {
+    "id": "2412.02301v1",
+    "title": "Large Multimodal Agents for Accurate Phishing Detection with Enhanced Token Optimization and Cost Reduction",
+    "authors": [
+      "Fouad Trad",
+      "Ali Chehab"
+    ],
+    "abstract": "With the rise of sophisticated phishing attacks, there is a growing need for\neffective and economical detection solutions. This paper explores the use of\nlarge multimodal agents, specifically Gemini 1.5 Flash and GPT-4o mini, to\nanalyze both URLs and webpage screenshots via APIs, thus avoiding the\ncomplexities of training and maintaining AI systems. Our findings indicate that\nintegrating these two data types substantially enhances detection performance\nover using either type alone. However, API usage incurs costs per query that\ndepend on the number of input and output tokens. To address this, we propose a\ntwo-tiered agentic approach: initially, one agent assesses the URL, and if\ninconclusive, a second agent evaluates both the URL and the screenshot. This\nmethod not only maintains robust detection performance but also significantly\nreduces API costs by minimizing unnecessary multi-input queries. Cost analysis\nshows that with the agentic approach, GPT-4o mini can process about 4.2 times\nas many websites per $100 compared to the multimodal approach (107,440 vs.\n25,626), and Gemini 1.5 Flash can process about 2.6 times more websites\n(2,232,142 vs. 862,068). These findings underscore the significant economic\nbenefits of the agentic approach over the multimodal method, providing a viable\nsolution for organizations aiming to leverage advanced AI for phishing\ndetection while controlling expenses.",
+    "published": "2024-12-03T09:13:52+00:00",
+    "updated": "2024-12-03T09:13:52+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CR"
+    ],
+    "doi": "10.1109/FLLM63129.2024.10852444",
+    "pdf_url": "http://arxiv.org/pdf/2412.02301v1"
+  }
+]

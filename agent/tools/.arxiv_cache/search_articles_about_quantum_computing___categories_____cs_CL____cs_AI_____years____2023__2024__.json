@@ -1,0 +1,99 @@
+[
+  {
+    "id": "2302.05597v1",
+    "title": "MatKB: Semantic Search for Polycrystalline Materials Synthesis Procedures",
+    "authors": [
+      "Xianjun Yang",
+      "Stephen Wilson",
+      "Linda Petzold"
+    ],
+    "abstract": "In this paper, we present a novel approach to knowledge extraction and\nretrieval using Natural Language Processing (NLP) techniques for material\nscience. Our goal is to automatically mine structured knowledge from millions\nof research articles in the field of polycrystalline materials and make it\neasily accessible to the broader community. The proposed method leverages NLP\ntechniques such as entity recognition and document classification to extract\nrelevant information and build an extensive knowledge base, from a collection\nof 9.5 Million publications. The resulting knowledge base is integrated into a\nsearch engine, which enables users to search for information about specific\nmaterials, properties, and experiments with greater precision than traditional\nsearch engines like Google. We hope our results can enable material scientists\nquickly locate desired experimental procedures, compare their differences, and\neven inspire them to design new experiments. Our website will be available at\nGithub \\footnote{https://github.com/Xianjun-Yang/PcMSP.git} soon.",
+    "published": "2023-02-11T04:18:07+00:00",
+    "updated": "2023-02-11T04:18:07+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2302.05597v1"
+  },
+  {
+    "id": "2403.07193v1",
+    "title": "CuentosIE: can a chatbot about \"tales with a message\" help to teach emotional intelligence?",
+    "authors": [
+      "Antonio Ferr\u00e1ndez",
+      "Roc\u00edo Lavigne-Cerv\u00e1n",
+      "Jes\u00fas Peral",
+      "Ignasi Navarro-Soria",
+      "\u00c1ngel Lloret",
+      "David Gil",
+      "Carmen Rocamora"
+    ],
+    "abstract": "In this article, we present CuentosIE (TalesEI: chatbot of tales with a\nmessage to develop Emotional Intelligence), an educational chatbot on emotions\nthat also provides teachers and psychologists with a tool to monitor their\nstudents/patients through indicators and data compiled by CuentosIE. The use of\n\"tales with a message\" is justified by their simplicity and easy understanding,\nthanks to their moral or associated metaphors. The main contributions of\nCuentosIE are the selection, collection, and classification of a set of highly\nspecialized tales, as well as the provision of tools (searching, reading\ncomprehension, chatting, recommending, and classifying) that are useful for\nboth educating users about emotions and monitoring their emotional development.\nThe preliminary evaluation of the tool has obtained encouraging results, which\nprovides an affirmative answer to the question posed in the title of the\narticle.",
+    "published": "2024-03-11T22:27:16+00:00",
+    "updated": "2024-03-11T22:27:16+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "I.2.0"
+    ],
+    "doi": "10.7717/peerj-cs.1866",
+    "pdf_url": "http://arxiv.org/pdf/2403.07193v1"
+  },
+  {
+    "id": "2308.03531v1",
+    "title": "Measuring Variety, Balance, and Disparity: An Analysis of Media Coverage of the 2021 German Federal Election",
+    "authors": [
+      "Michael F\u00e4rber",
+      "Jannik Schwade",
+      "Adam Jatowt"
+    ],
+    "abstract": "Determining and measuring diversity in news articles is important for a\nnumber of reasons, including preventing filter bubbles and fueling public\ndiscourse, especially before elections. So far, the identification and analysis\nof diversity have been illuminated in a variety of ways, such as measuring the\noverlap of words or topics between news articles related to US elections.\nHowever, the question of how diversity in news articles can be measured\nholistically, i.e., with respect to (1) variety, (2) balance, and (3)\ndisparity, considering individuals, parties, and topics, has not been\naddressed. In this paper, we present a framework for determining diversity in\nnews articles according to these dimensions. Furthermore, we create and provide\na dataset of Google Top Stories, encompassing more than 26,000 unique headlines\nfrom more than 900 news outlets collected within two weeks before and after the\n2021 German federal election. While we observe high diversity for more general\nsearch terms (e.g., \"election\"), a range of search terms (\"education,\"\n\"Europe,\" \"climate protection,\" \"government\") resulted in news articles with\nhigh diversity in two out of three dimensions. This reflects a more subjective,\ndedicated discussion on rather future-oriented topics.",
+    "published": "2023-08-07T12:30:00+00:00",
+    "updated": "2023-08-07T12:30:00+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2308.03531v1"
+  },
+  {
+    "id": "2305.09410v1",
+    "title": "About Evaluation of F1 Score for RECENT Relation Extraction System",
+    "authors": [
+      "Micha\u0142 Olek"
+    ],
+    "abstract": "This document contains a discussion of the F1 score evaluation used in the\narticle 'Relation Classification with Entity Type Restriction' by Shengfei Lyu,\nHuanhuan Chen published on Findings of the Association for Computational\nLinguistics: ACL-IJCNLP 2021. The authors created a system named RECENT and\nclaim it achieves (then) a new state-of-the-art result 75.2 (previous 74.8) on\nthe TACRED dataset, while after correcting errors and reevaluation the final\nresult is 65.16",
+    "published": "2023-05-16T12:55:43+00:00",
+    "updated": "2023-05-16T12:55:43+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "doi": null,
+    "pdf_url": "http://arxiv.org/pdf/2305.09410v1"
+  },
+  {
+    "id": "2403.15401v3",
+    "title": "Large Language Model for Mental Health: A Systematic Review",
+    "authors": [
+      "Zhijun Guo",
+      "Alvina Lai",
+      "Johan Hilge Thygesen",
+      "Joseph Farrington",
+      "Thomas Keen",
+      "Kezhi Li"
+    ],
+    "abstract": "Large language models (LLMs) have attracted significant attention for\npotential applications in digital health, while their application in mental\nhealth is subject to ongoing debate. This systematic review aims to evaluate\nthe usage of LLMs in mental health, focusing on their strengths and limitations\nin early screening, digital interventions, and clinical applications. Adhering\nto PRISMA guidelines, we searched PubMed, IEEE Xplore, Scopus, JMIR, and ACM\nusing keywords: 'mental health OR mental illness OR mental disorder OR\npsychiatry' AND 'large language models'. We included articles published between\nJanuary 1, 2017, and April 30, 2024, excluding non-English articles. 30\narticles were evaluated, which included research on mental health conditions\nand suicidal ideation detection through text (n=15), usage of LLMs for mental\nhealth conversational agents (CAs) (n=7), and other applications and\nevaluations of LLMs in mental health (n=18). LLMs exhibit substantial\neffectiveness in detecting mental health issues and providing accessible,\nde-stigmatized eHealth services. However, the current risks associated with the\nclinical use might surpass their benefits. The study identifies several\nsignificant issues: the lack of multilingual datasets annotated by experts,\nconcerns about the accuracy and reliability of the content generated,\nchallenges in interpretability due to the 'black box' nature of LLMs, and\npersistent ethical dilemmas. These include the lack of a clear ethical\nframework, concerns about data privacy, and the potential for over-reliance on\nLLMs by both therapists and patients, which could compromise traditional\nmedical practice. Despite these issues, the rapid development of LLMs\nunderscores their potential as new clinical aids, emphasizing the need for\ncontinued research and development in this area.",
+    "published": "2024-02-19T17:58:41+00:00",
+    "updated": "2024-08-12T21:46:16+00:00",
+    "categories": [
+      "cs.CY",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "doi": "10.2196/preprints.57400",
+    "pdf_url": "http://arxiv.org/pdf/2403.15401v3"
+  }
+]
